@@ -1,5 +1,8 @@
 -- Tables list :
+
 -- Company.Employees for DDL operations (create, alter, rename, truncate, drop)
+
+
 -- Company.Managers for DML operations (insert, update, delete)
 -- Company.Drivers for DQL operations (select, distinct, where, order by, limit, offset)
 -- School.Students for aggregate functions (min, max, sum, avg, count)
@@ -13,6 +16,27 @@
 -- products.pens_data for logical operators (any, all, exists)
 -- School.workers_data for null functions (coalesce, ifnull)
 -- ------------------------------------------------------------------------------------------------------------
+-- 1) Employees table :
+
+create table Company.Employees (
+id int,
+name varchar(255),
+salary int);
+
+insert into Company.Employees (id, name, salary)
+values
+(101, "Anusha", 90500),
+(201, "Bindhu", 85600),
+(301, "Chitra", 45000),
+(401, "Divya", 20500);
+
+select * from Company.Employees;
+-- ============================================================================================================
+
+
+
+
+
 -- 1) Drivers table : 
 
 create table Company.Drivers (
