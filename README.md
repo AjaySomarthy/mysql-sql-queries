@@ -19,13 +19,13 @@ This repository focuses specifically on **MySQL** and its commonly used SQL stat
 
 ### Data Definition Language (DDL)
 
-- `CREATE`
-- `ALTER`
-- `DROP`
-- `TRUNCATE`
-- `RENAME`
 - Creating and Modifying Databases
 - Creating and Modifying Tables
+- `CREATE`
+- `ALTER`
+- `RENAME`
+- `TRUNCATE`
+- `DROP`
 
 ### Data Manipulation Language (DML)
 
