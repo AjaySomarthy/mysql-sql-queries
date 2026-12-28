@@ -19,7 +19,7 @@ values
 
 -- now it show the data of table
 select * from Company.Employees;
-
+------------------------------------------------------------------------------------------------------------------
 -- creating another table from existing table
 create table Company.HighPayEmployees as
 select * from Company.Employees
