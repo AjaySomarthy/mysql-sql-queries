@@ -15,3 +15,7 @@ select * from company.managers;
 -- inserting only id, name from managers to id2, name2 in managers2
 insert into company.managers2 (id2, name2)
 select id, name from company.managers;
+
+-- inserting values using select
+insert into company.managers2
+select 501, "Esha", "Sales";
