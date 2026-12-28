@@ -1,13 +1,8 @@
--- CREATE DATABASE usage
-
--- creating a database
+-- Creating a database
 create database Company;
 
-use database_name;
-use Company;
-
------------------------------------------------------------------------------------------
--- SHOW DATABASES usage
-
--- showing all the databases
+-- Showing the databases
 show databases;
+
+-- Using the database
+use Company;
