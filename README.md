@@ -241,6 +241,12 @@ This repository is created to:
 - **MySQL**
 - **SQL**
 
+## Links
+
+- **SQL Tutorial & Online Editor** : W3Schools : https://www.w3schools.com/sql/default.asp
+- **SQL Online Editor** : Programiz : https://www.programiz.com/sql/online-compiler
+- **MySQL Tutorial** : W3Schools : https://www.w3schools.com/mysql/default.asp
+  
 ## 👨‍💻 Author
 
 **Ajay Somarthy**
