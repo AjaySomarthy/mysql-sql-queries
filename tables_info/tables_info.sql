@@ -3,8 +3,8 @@
 -- Company.Employees for DDL operations (create, alter, rename, truncate, drop)
 -- Company.Managers for DML operations (insert, update, delete)
 -- Company.Drivers for DQL operations (select, distinct, where, order by, limit, offset)
-
 -- School.Students for aggregate functions (min, max, sum, avg, count)
+
 -- School.Teachers for null values (is null, is not null)
 -- School.students_data for joins (inner, left, right, cross, and self joins)
 -- School.department_data for joins (inner, left, right, cross, and self joins)
@@ -67,7 +67,7 @@ values
 
 select * from Company.Drivers;
 -- ============================================================================================================
--- 2) Students table : 
+-- 4) Students table : 
 
 create database School;
 
@@ -87,6 +87,8 @@ values
 
 select * from school.students;
 -- ============================================================================================================
+
+
 -- 3) Teachers table : 
 
 create table School.Teachers (
