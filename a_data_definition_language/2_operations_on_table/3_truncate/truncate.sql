@@ -1,6 +1,6 @@
 -- TRUNCATE TABLE usage
 
 -- truncating a table, it will delete all the rows only
-truncate table Company.HighPayEmployees;
+truncate table HighPayEmployees;
 
-select * from Company.HighPayEmployees;
+select * from HighPayEmployees;
