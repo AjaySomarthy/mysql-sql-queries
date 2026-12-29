@@ -2,9 +2,8 @@
 
 -- Company.Employees for DDL operations (create, alter, rename, truncate, drop)
 -- Company.Managers for DML operations (insert, update, delete)
-
-
 -- Company.Drivers for DQL operations (select, distinct, where, order by, limit, offset)
+
 -- School.Students for aggregate functions (min, max, sum, avg, count)
 -- School.Teachers for null values (is null, is not null)
 -- School.students_data for joins (inner, left, right, cross, and self joins)
@@ -48,13 +47,13 @@ values
 
 select * from Company.Managers;
 -- ============================================================================================================
-
-
-
--- 1) Drivers table : 
+-- 3) Drivers table : 
 
 create table Company.Drivers (
-id int, name varchar(255), shift varchar(255), salary int);
+id int,
+name varchar(255),
+shift varchar(255),
+salary int);
 
 insert into Company.Drivers (id, name, shift, salary)
 values

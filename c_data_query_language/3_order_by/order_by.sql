@@ -22,7 +22,7 @@ order by salary desc;
 -- order by on multiple columns
 -- with asc and asc
 select * from company.drivers
-order by Shift asc, salary asc;
+order by shift asc, salary asc;
 
 -- with asc and desc
 select * from company.drivers
