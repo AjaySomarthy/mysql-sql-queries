@@ -1,19 +1,15 @@
 -- DELETE usage
 
 -- first check the table and its data
-select * from company.managers;
+select * from managers;
 
 -- deleting a single row from the table
-delete from company.managers
+delete from managers
 where id = 401;
 
 -- deleting multiple rows from the table
-delete from company.managers
+delete from managers
 where id >= 600;
 
 -- deleting all the rows from the table
-delete from company.managers;
-
-
--- NOTE : to delete the entire table we use drop command
-drop table company.managers;
+delete from managers;

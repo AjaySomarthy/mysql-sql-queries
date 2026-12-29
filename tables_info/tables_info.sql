@@ -1,9 +1,9 @@
 -- Tables list :
 
 -- Company.Employees for DDL operations (create, alter, rename, truncate, drop)
-
-
 -- Company.Managers for DML operations (insert, update, delete)
+
+
 -- Company.Drivers for DQL operations (select, distinct, where, order by, limit, offset)
 -- School.Students for aggregate functions (min, max, sum, avg, count)
 -- School.Teachers for null values (is null, is not null)
@@ -32,8 +32,22 @@ values
 
 select * from Company.Employees;
 -- ============================================================================================================
+-- 2) Managers table :
 
+create table Company.Managers (
+id int,
+name varchar(255),
+department varchar(255));
 
+insert into Company.Managers (id, name, department)
+values
+(101, 'Anusha', 'Sales'),
+(201, 'Bindhu', 'Marketing'),
+(301, 'Chitra', 'Finance'),
+(401, 'Divya', 'IT');
+
+select * from Company.Managers;
+-- ============================================================================================================
 
 
 

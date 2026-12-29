@@ -1,23 +1,22 @@
 -- UPDATE usage
 
 -- first check the table and its data
-select * from company.managers;
+select * from managers;
 
 -- updating a single value of one column
-update company.managers
+update managers
 set name = "Anusha Patel"
 where id = 101;
 
-alter table company.managers
-add Area varchar(255);
+-- updating multiple values of a single column
+update managers
+set department = 'HR'
+where id >= 501;
 
 -- updating all the values of one column
-update company.managers
-set Area = "Hyderabad";
-
-alter table company.managers
-add Salary int;
+update managers
+set department = 'Finance';
 
 -- updating all the values of multiple columns
-update company.managers
-set Area = "Bangalore", Salary = 50000;
+update managers
+set name = 'Anusha', department = 'IT';
