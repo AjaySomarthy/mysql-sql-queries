@@ -29,12 +29,12 @@ This repository focuses specifically on **MySQL** and its commonly used SQL stat
 
 ### Data Manipulation Language (DML)
 
-- `INSERT`
-- `UPDATE`
-- `DELETE`
 - Inserting Multiple Records
 - Updating Records with Conditions
 - Deleting Records with Conditions
+- `INSERT`
+- `UPDATE`
+- `DELETE`
 
 ### Data Query Language (DQL)
 
