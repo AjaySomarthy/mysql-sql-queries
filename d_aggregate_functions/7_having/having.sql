@@ -1,6 +1,8 @@
 -- HAVING usage
 
--- Creation of Students table is avialable in tables
+-- Creation of "Students" table is avialable in "tables_info"
+
+use School;
 
 -- first check the table data
 select * from School.Students;
