@@ -3,11 +3,12 @@
 -- Company.Employees for DDL operations (create, alter, rename, truncate, drop)
 -- Company.Managers for DML operations (insert, update, delete)
 -- Company.Drivers for DQL operations (select, distinct, where, order by, limit, offset)
--- School.Students for aggregate functions (min, max, sum, avg, count)
 
--- School.Teachers for null values (is null, is not null)
+-- School.Students for aggregate functions (min, max, sum, avg, count)
 -- School.students_data for joins (inner, left, right, cross, and self joins)
 -- School.department_data for joins (inner, left, right, cross, and self joins)
+
+-- School.Teachers for null values (is null, is not null)
 -- Company.developers_data for combining data operations (union, union all)
 -- Company.testers_data for combining data operations (union, union all)
 -- products.books_data for logical operators (any, all, exists)
@@ -17,45 +18,53 @@
 -- ------------------------------------------------------------------------------------------------------------
 -- 1) Employees table :
 
-create table Company.Employees (
+create database Company;
+
+use Company;
+
+create table Employees (
 id int,
 name varchar(255),
 salary int);
 
-insert into Company.Employees (id, name, salary)
+insert into Employees (id, name, salary)
 values
 (101, "Anusha", 90500),
 (201, "Bindhu", 85600),
 (301, "Chitra", 45000),
 (401, "Divya", 20500);
 
-select * from Company.Employees;
+select * from Employees;
 -- ============================================================================================================
 -- 2) Managers table :
 
-create table Company.Managers (
+use Company;
+
+create table Managers (
 id int,
 name varchar(255),
 department varchar(255));
 
-insert into Company.Managers (id, name, department)
+insert into Managers (id, name, department)
 values
 (101, 'Anusha', 'Sales'),
 (201, 'Bindhu', 'Marketing'),
 (301, 'Chitra', 'Finance'),
 (401, 'Divya', 'IT');
 
-select * from Company.Managers;
+select * from Managers;
 -- ============================================================================================================
 -- 3) Drivers table : 
 
-create table Company.Drivers (
+use Company;
+
+create table Drivers (
 id int,
 name varchar(255),
 shift varchar(255),
 salary int);
 
-insert into Company.Drivers (id, name, shift, salary)
+insert into Drivers (id, name, shift, salary)
 values
 (101, "Anusha", "Day", 60500),
 (201, "Bindhu", "Day", 55000),
@@ -65,16 +74,21 @@ values
 (501, "Eesha", "Night", 45000),
 (601, "Fathima", "Night", 35000);
 
-select * from Company.Drivers;
+select * from Drivers;
 -- ============================================================================================================
 -- 4) Students table : 
 
 create database School;
 
-create table School.Students (
-id int, name varchar(255), branch varchar(255), marks int);
+use School;
 
-insert into school.students (id, name, branch, marks)
+create table Students (
+id int,
+name varchar(255),
+branch varchar(255),
+marks int);
+
+insert into students (id, name, branch, marks)
 values
 (101, "Anusha", "ECE", 99),
 (102, "Bindhu", "ECE", 32),
@@ -85,8 +99,44 @@ values
 (203, "Ganga", "Mech", 35),
 (204, "Harika", "Mech", 10);
 
-select * from school.students;
+select * from students;
 -- ============================================================================================================
+-- 5) students_data table :
+
+use School;
+
+create table students_data (
+student_id int,
+student_name varchar(255),
+student_marks int);
+
+insert into students_data
+values
+(101, "Anusha", 90),
+(201, "Bindhu", 80),
+(301, "Chitra", 50);
+
+select * from students_data;
+-- ============================================================================================================
+-- 6) department_data table :
+
+use School;
+
+create table department_data (
+dept_id int,
+dept_name varchar(255));
+
+insert into department_data 
+values
+(101, "Sales"),
+(201, "Banking"),
+(101, "Marketing"),
+(401, "Finance");
+
+select * from department_data;
+-- ============================================================================================================
+
+
 
 
 -- 3) Teachers table : 
@@ -103,33 +153,7 @@ values
 
 select * from School.Teachers;
 -- ============================================================================================================
--- 4) students_data table :
 
-create table school.students_data (
-student_id int, student_name varchar(255), student_marks int);
-
-insert into school.students_data
-values
-(101, "Anusha", 90),
-(201, "Bindhu", 80),
-(301, "Chitra", 50);
-
-select * from school.students_data;
--- ============================================================================================================
--- 5) department_data table :
-
-create table school.department_data (
-dept_id int, dept_name varchar(255));
-
-insert into school.department_data 
-values
-(101, "Sales"),
-(201, "Banking"),
-(101, "Marketing"),
-(401, "Finance");
-
-select * from school.department_data;
--- ============================================================================================================
 -- 6) developers_data table :
 
 create table company.developers_data (
