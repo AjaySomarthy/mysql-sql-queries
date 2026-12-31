@@ -1,14 +1,14 @@
--- UNION
+-- UNION usage
 
--- Creation of developers_data, testers_data tables are avialable in tables
+-- Creation of developers_data, testers_data tables are avialable in tables_info
+
+use Company;
 
 -- first check the table data
-select * from company.developers_data;
-
-select * from company.testers_data;
-
+select * from developers_data;
+select * from testers_data;
 
 -- union
-select * from company.developers_data
+select * from developers_data
 union
-select * from company.testers_data;
+select * from testers_data;
