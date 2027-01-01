@@ -13,6 +13,8 @@
 
 -- Persons.persons_data for constraints and keys (not null, unique, primary key, check, default, auto_increment)
 
+-- College.Students for window functions (row_number(), rank(), dense_rank())
+
 -- School.Teachers for null values (is null, is not null)
 
 -- products.books_data for logical operators (any, all, exists)
@@ -193,6 +195,35 @@ values
 
 select * from persons_data;
 -- ============================================================================================================
+-- 10) Students table :
+
+create database College;
+
+use College;
+
+create table Students (
+id int,
+name1 varchar(255),
+branch varchar(255),
+marks int);
+
+insert into Students
+values
+(101, 'Anusha', 'ECE', 99),
+(102, 'Bindhu', 'ECE', 85),
+(103, 'Chitra', 'ECE', 85),
+(104, 'Divya', 'ECE', 76),
+(101, 'Anusha', 'ECE', 99),
+(201, 'Eesha', 'Mech', 92),
+(202, 'Fathima', 'Mech', 92),
+(203, 'Ganga', 'Mech', 92),
+(204, 'Harika', 'Mech', 74),
+(205, 'Indhu', 'Mech', 36),
+(202, 'Fathima', 'Mech', 92);
+
+select * from Students;
+-- ============================================================================================================
+
 
 
 
