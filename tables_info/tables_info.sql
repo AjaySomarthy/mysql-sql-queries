@@ -11,6 +11,8 @@
 -- Company.developers_data for combining data operations (union, union all)
 -- Company.testers_data for combining data operations (union, union all)
 
+-- Persons.persons_data for constraints and keys (not null, unique, primary key, check, default, auto_increment)
+
 -- School.Teachers for null values (is null, is not null)
 
 -- products.books_data for logical operators (any, all, exists)
@@ -171,6 +173,25 @@ values
 (501, "Eesha", 25000);
 
 select * from testers_data;
+-- ============================================================================================================
+-- 9) persons_data table :
+
+create database Persons;
+
+use Persons;
+
+create table persons_data (
+id int,
+name varchar(255),
+age int,
+area varchar(255));
+
+insert into persons_data (id, name, age, area)
+values
+(1, "Anusha", 20, "Ahmedabad"),
+(2, "Bindhu", 21, "Bangalore");
+
+select * from persons_data;
 -- ============================================================================================================
 
 
