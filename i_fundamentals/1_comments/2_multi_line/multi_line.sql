@@ -1,17 +1,19 @@
--- MULTI-LINE comment in MySQL
+-- MULTI-LINE comment
 
 /* This is
 multiline
 comment */
 
-/* multi-line comment usage */
-select * from school.students;
+use College;
 
-select * from school.students;   /* multi-line comment usage */
+/* multi-line comment usage */
+select * from Students;
+
+select * from Students;   /* multi-line comment usage */
 
 -- will return id, marks columns
 select id, /* name, branch, */ marks
-from school.students;
+from Students;
 
 -- will return id, marks columns
 select id,
@@ -20,4 +22,4 @@ name,
 branch,
 */
 marks
-from school.students;
+from Students;

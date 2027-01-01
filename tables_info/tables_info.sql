@@ -14,8 +14,8 @@
 -- Persons.persons_data for constraints and keys (not null, unique, primary key, check, default, auto_increment)
 
 -- College.Students for window functions (row_number(), rank(), dense_rank())
-
--- School.Teachers for null values (is null, is not null)
+-- College.Students for Comments (single-line comment, multi-line comment)
+-- College.Teachers for null values (is null, is not null)
 
 -- products.books_data for logical operators (any, all, exists)
 -- products.clothes_data for logical operators (any, all, exists)
@@ -203,7 +203,7 @@ use College;
 
 create table Students (
 id int,
-name1 varchar(255),
+name varchar(255),
 branch varchar(255),
 marks int);
 
@@ -223,23 +223,22 @@ values
 
 select * from Students;
 -- ============================================================================================================
+-- 11) Teachers table : 
 
+use College;
 
+create table Teachers (
+name varchar(255),
+salary int);
 
-
--- 3) Teachers table : 
-
-create table School.Teachers (
-name varchar(255), salary int);
-
-insert into School.Teachers (name, salary)
+insert into Teachers (name, salary)
 values
-("Anusha", 55000),
-("Bindhu", null),
+('Anusha', 55000),
+('Bindhu', null),
 (null, 35000),
 (null, null);
 
-select * from School.Teachers;
+select * from Teachers;
 -- ============================================================================================================
 
 
