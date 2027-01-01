@@ -17,6 +17,8 @@
 -- College.Students for Comments (single-line comment, multi-line comment)
 -- College.Teachers for null values (is null, is not null)
 
+-- Company.Drivers for operators (arithmetic operators, comparison operators, logical operators)
+
 -- products.books_data for logical operators (any, all, exists)
 -- products.clothes_data for logical operators (any, all, exists)
 -- products.pens_data for logical operators (any, all, exists)

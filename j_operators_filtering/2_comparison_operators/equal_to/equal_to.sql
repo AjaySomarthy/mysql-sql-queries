@@ -1,16 +1,18 @@
 -- = operator usage
 
--- Creation of Drivers table is avialable in tables
+use Company;
+
+-- Creation of Drivers table is avialable in tables_info
 
 -- first check the table data
-select * from company.drivers;
+select * from Drivers;
 
 -- = operator on Strings
-select * from company.drivers
-where name = "Anusha";
+select * from Drivers
+where name = 'Anusha';
 
 -- = operator on Integers
-select * from company.drivers
+select * from Drivers
 where salary = 45000;
 
 
