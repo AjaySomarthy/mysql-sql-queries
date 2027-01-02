@@ -1,16 +1,18 @@
 -- IFNULL usage
 
--- Creation on workers_data table is available in tables
+use School;
+
+-- Creation on workers_data table is available in tables_info
 
 -- First check the table data 
-select * from school.workers_data;
+select * from workers_data;
 
 -- We will get NULL for worker_savings column for worker_id=2
 select *, worker_salary - worker_expenses worker_savings
-from school.workers_data;
+from workers_data;
 
 -- ifnull usage
 -- To avoid null values in worker_savings column we use ifnull
 -- ifnull treats null values as 0
 select *, worker_salary - ifnull(worker_expenses, 0) worker_savings
-from school.workers_data;
+from workers_data;

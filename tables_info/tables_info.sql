@@ -27,7 +27,13 @@
 -- Persons.persons_data_1 for database objects (indexes, views)
 -- School.Students for database objects (stored procedures)
 
+-- Persons.persons_data_2 for date time functions (date, datetime, timestamp, time, year)
+
+-- School.Students for case statement
+
 -- School.workers_data for null functions (coalesce, ifnull)
+
+-- Company.Drivers for transactions datacontrol (commit, rollback)
 -- ------------------------------------------------------------------------------------------------------------
 -- 1) Employees table :
 
@@ -306,25 +312,7 @@ values
 
 select * from pens_data;
 -- ============================================================================================================
--- 15) workers_data table : 
-
-use Products;
-
-create table workers_data (
-worker_id int,
-worker_name varchar(255),
-worker_salary int,
-worker_expenses int);
-
-insert into workers_data
-values
-(1, 'Anusha', 55000, 15000),
-(2, 'Bindhu', 40000, null),
-(3, 'Chitra', 30000, 10000);
-
-select * from workers_data;
--- ============================================================================================================
--- 16) persons_data_1 table :
+-- 15) persons_data_1 table :
 
 use Persons;
 
@@ -343,4 +331,38 @@ values
 
 select * from persons_data_1;
 -- ============================================================================================================
+-- 16) persons_data_2 table :
 
+use Persons;
+
+create table persons_data_2 (
+id int,
+name varchar(255),
+dob date);
+
+insert into persons_data_2
+values
+(1, 'Anusha', '2001-01-21'),
+(2, 'Bindhu', '2002-02-22'),
+(3, 'Chitra', '2003-03-23');
+
+select * from persons_data_2;
+-- ============================================================================================================
+-- 17) workers_data table : 
+
+use School;
+
+create table workers_data (
+worker_id int,
+worker_name varchar(255),
+worker_salary int,
+worker_expenses int);
+
+insert into workers_data
+values
+(1, 'Anusha', 55000, 15000),
+(2, 'Bindhu', 40000, null),
+(3, 'Chitra', 30000, 10000);
+
+select * from workers_data;
+-- ============================================================================================================
