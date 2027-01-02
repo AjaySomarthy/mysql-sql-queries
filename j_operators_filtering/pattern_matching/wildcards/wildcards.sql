@@ -1,36 +1,38 @@
 -- wildcards usage
 
--- Creation of Drivers table is avialable in tables
+use Company;
+
+-- Creation of Drivers table is avialable in tables_info
 
 -- first check the table data
-select * from company.drivers;
+select * from Drivers;
 
 
 -- % wildcard usage
-select * from company.drivers
-where name like "%";
+select * from Drivers
+where name like '%';
 
-select * from company.drivers
-where name like "%a";
+select * from Drivers
+where name like '%a';
 
-select * from company.drivers
-where name like "%A";
+select * from Drivers
+where name like '%A';
 
-select * from company.drivers
-where name like "a%";
+select * from Drivers
+where name like 'a%';
 
-select * from company.drivers
-where name like "%a%";
+select * from Drivers
+where name like '%a%';
 
 
 -- _ wildcard usage
-select * from company.drivers
-where name like "_n_sh_";
+select * from Drivers
+where name like '_n_sh_';
 
-select * from company.drivers
-where name like "B_ndh_";
+select * from Drivers
+where name like 'B_ndh_';
 
 
 -- %_ wildcards both
-select * from company.drivers
-where name like "_i%";
+select * from Drivers
+where name like '_i%';

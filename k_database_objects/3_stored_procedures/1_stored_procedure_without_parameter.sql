@@ -1,60 +1,62 @@
 -- stored procedures usage without parameter
 
--- Creation od Students table is available in tables
+use School;
+
+-- Creation od Students table is available in tables_info
 
 -- First check the table data
-select * from school.students;
+select * from Students;
 -- ------------------------------------------------------------------------------------------------------------
 -- 1) Finding the distinction students from the students table
 
 delimiter //
-create procedure school.GetDistinctionStudents()
+create procedure GetDistinctionStudents()
 begin 
-  select * from school.students
+  select * from Students
   where marks >= 80;
 end //
 delimiter ;
 
 -- calling the stored procedure
-call school.GetDistinctionStudents();
+call GetDistinctionStudents();
 
 -- the above should give this result
-select * from school.students
+select * from Students
 where marks >= 80;
 -- ------------------------------------------------------------------------------------------------------------
 -- 2) Finding the passed students from the students table
 
 delimiter //
-create procedure school.GetPassedStudents()
+create procedure GetPassedStudents()
 begin 
-  select * from school.students
+  select * from Students
   where marks >= 35;
 end //
 delimiter ;
 
 -- calling the stored procedure
-call school.GetPassedStudents();
+call GetPassedStudents();
 
 -- the above should give this result
-select * from school.students
+select * from Students
 where marks >= 35;
 -- ------------------------------------------------------------------------------------------------------------
 -- 3) Finding the failed students from the table students
 
 delimiter //
-create procedure school.GetFailedStudents()
+create procedure GetFailedStudents()
 begin
-  select * from school.students
+  select * from Students
   where marks < 35;
 end //
 delimiter ;
 
 -- calling the stored procedure
-call school.GetFailedStudents();
+call GetFailedStudents();
 
 -- the above should give this result
-select * from school.students
+select * from Students
 where marks < 35;
 -- ------------------------------------------------------------------------------------------------------------
 -- deleting the stored procedure
-drop procedure school.GetPassedStudents;
+drop procedure GetPassedStudents;
